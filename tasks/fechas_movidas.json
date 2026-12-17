@@ -1,0 +1,26 @@
+{
+ "policy": "Dates of hotel bookings that would pass during the run moved one year ahead, as in the previous 615 run; nothing else changed. Base: the 615 tasks of the previous run.",
+ "base_sha256": "00d535ea8cf1d815ecfd07520fae8e87cf3fb1738977cbf8beec17494845ff5b",
+ "moved": [
+  {
+   "id": "Booking--0",
+   "before": "Find a Mexico hotel with deals for December 25-26, 2026.",
+   "after": "Find a Mexico hotel with deals for December 25-26, 2027."
+  },
+  {
+   "id": "Booking--2",
+   "before": "Find a hotel in Ohio From December 20th to December 23th, 2026 for 3 adults and 2 rooms.",
+   "after": "Find a hotel in Ohio From December 20th to December 23th, 2027 for 3 adults and 2 rooms."
+  },
+  {
+   "id": "Booking--4",
+   "before": "Search for the cheapest Hotel near Kashi Vishwanath Temple that offer breakfast from Dec 25th - Dec 26th, 2026.",
+   "after": "Search for the cheapest Hotel near Kashi Vishwanath Temple that offer breakfast from Dec 25th - Dec 26th, 2027."
+  },
+  {
+   "id": "Booking--8",
+   "before": "Get the hotel with highest review score and free cancelation in Chennai for 20/12/2026 - 21/12/2026.",
+   "after": "Get the hotel with highest review score and free cancelation in Chennai for 20/12/2027 - 21/12/2027."
+  }
+ ]
+}
