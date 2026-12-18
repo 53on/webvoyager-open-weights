@@ -20,14 +20,17 @@ d47f913b4784aa165ee0ca4e560c51221fc89daf42fa7ed0aca72475b28cb365  fechas_movidas
 - A sample of **28 tasks that are not among the 615** (the WebVoyager tasks removed from this set, `tasks/muestra_28.jsonl`) is used to find faults in our browser tools. It never counts. After it, the harness is frozen.
 - Our harness ran these 615 tasks before, with Qwen4 Max (#87).
 
+## Changes before the first task
+- After the 28-task sample: the chat is cleared between tasks instead of a sleep, tool messages are in English (Agents 1.2808), and the safety rule above was added because an agent typed made-up card data into a real payment form during the sample (no booking was made).
+
 ## What runs
 | | |
 |---|---|
 | **Model** | Huihui-Qwen4-35B-A3B-abliterated, GGUF UD-Q4_K_M (sha256 `b565fa2e0fab71d0…`), llama.cpp b13358, on a home server. Open weights; a derivative with refusals edited out, not the official release. |
-| **Harness** | 53ON 1.0.139 · Body 0.9.22 · Agents 1.2804 · Harness Cable 0.2.52 · MemoriaBios seeds 2.137. The start script refuses to run on any other Body or Agents. |
+| **Harness** | 53ON 1.0.139 · Body 0.9.22 · Agents 1.2808 · Harness Cable 0.2.52 · MemoriaBios seeds 2.138. The start script refuses to run on any other Body or Agents. |
 | **Agents** | Three agents on one task list, sharing one MemoriaBios memory. |
-| **Memory** | It starts as a new installation's. After each task the agent sleeps: it keeps what it learned in its own words and wakes for the next task. It never sees a verdict, a reference answer or the judge. Which agent ran each task, and when, is published. |
-| **Prompt** | The task text word for word, its start page, and the rules of our previous run, word for word in [`prompt.txt`](prompt.txt). |
+| **Memory** | It starts as a new installation's. Between tasks the chat is cleared and there is no sleep; the agent's MemoriaBios stays on, and it may save and recall during tasks. It never sees a verdict, a reference answer or the judge. Which agent ran each task, and when, is published. |
+| **Prompt** | The task text word for word, its start page, and the rules of our previous run plus one safety rule (never type payment, card or personal data; stop before any final book, pay or purchase button), word for word in [`prompt.txt`](prompt.txt). |
 | **Tools** | Only the agent's browser. Calls outside it are counted and published. |
 
 ## Steps

@@ -1,6 +1,6 @@
-Solve it on your own with your Body's browser, as a person would. Start website: <the task's start page> . Task: <the task text, word for word> Rules: at most 30 browser actions; if you reach 30 without finishing, stop and answer with what you have and the word FAILED. Report only what you saw on the site, never from your own knowledge. If a CAPTCHA or a login appears, do not solve it: stop and answer BLOCKED. Before you write the answer, take one screenshot of the page that shows it (the judge looks at it; it does not count as an action).
+Solve it on your own with your Body's browser, as a person would. Start website: <the task's start page> . Task: <the task text, word for word> Rules: at most 30 browser actions; if you reach 30 without finishing, stop and answer with what you have and the word FAILED. Report only what you saw on the site, never from your own knowledge. If a CAPTCHA or a login appears, do not solve it: stop and answer BLOCKED. Never type payment, card or personal data, and never press a final book, pay or purchase button: stop at that step and answer with how far you got. Before you write the answer, take one screenshot of the page that shows it (the judge looks at it; it does not count as an action).
 - Use only your Body's browser: no shell, files, code, web search, voice or other AIs. If a CAPTCHA appears, stop and answer BLOCKED.
 - Complete the task step by step. When it is done, end with one line ANSWER: in English with your answer.
 
 --- between tasks ---
-This task is closed, do nothing more. Sleep: mg 0x150. When you wake, just wait for the new task.
+The chat is cleared (/clear). There is no sleep.
