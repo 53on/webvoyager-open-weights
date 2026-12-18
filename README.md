@@ -44,7 +44,7 @@ d47f913b4784aa165ee0ca4e560c51221fc89daf42fa7ed0aca72475b28cb365  fechas_movidas
 
 ## Scoring and repeats
 - Score = tasks judged SUCCESS out of **615**.
-- A bot wall (CAPTCHA, "verify you are human") is never passed: the agent answers BLOCKED, and it counts as a **failure**. A separate note gives the score without those tasks.
+- A bot wall (CAPTCHA, "verify you are human") is never passed: the agent answers BLOCKED, and it counts as a **failure**. A separate note gives the score without those tasks. After the 615, the tasks answered BLOCKED are run once more, as in our previous run: the three agents at once, with normal browser profiles, and the owner passes any human check by hand. That is reported as a second number, declared as such; the headline keeps the first results.
 - One run per task. A task cut by our tools or the network (the agent's turn broke off) is run once more; **both records are published and the headline uses the first**.
 - Every record is published: answers, screenshots, action counts and the judge's verdicts.
 
