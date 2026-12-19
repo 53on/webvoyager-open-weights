@@ -1,6 +1,6 @@
 # 53ON Harness on WebVoyager with a small open model: conditions, fixed before the run
 
-Published in our repository before the first task of the run; nothing below changes after it.
+Published in our repository before the first task of the run; nothing below changes after it, except what «Changes during the run» says.
 
 ## Tasks
 - The same 615 tasks as our previous WebVoyager run ([steel-dev/leaderboard#87](https://github.com/steel-dev/leaderboard/pull/87)), in `tasks/WebVoyager_615.jsonl`.
@@ -23,11 +23,14 @@ d47f913b4784aa165ee0ca4e560c51221fc89daf42fa7ed0aca72475b28cb365  fechas_movidas
 ## Changes before the first task
 - After the 28-task sample: the chat is cleared between tasks instead of a sleep, tool messages are in English (Agents 1.2808), and the safety rule above was added because an agent typed made-up card data into a real payment form during the sample (no booking was made). Body 0.9.23 fixes four general tool messages the sample showed were wrong or unclear: a page that loaded was reported as a timeout; a change inside an iframe was reported as no change; a dialog covering a click was reported as a raw error instead of naming the dialog and how to close it; text typed into an iframe was not explained. None is specific to a site or a task.
 
+## Changes during the run
+- 18 December 2026, after 117 of the 615 tasks, with the run paused: the agent app went from Agents 1.2808 to 1.2826. It was updated for all our users that evening, not for this test; among other things it changes how the app keeps chats that are not on screen. The tasks, the prompt, the browser tools (Body 0.9.23), the model and the judge did not change. Results will be reported for the tasks before and after this point.
+
 ## What runs
 | | |
 |---|---|
 | **Model** | Huihui-Qwen4-35B-A3B-abliterated, GGUF UD-Q4_K_M (sha256 `b565fa2e0fab71d0…`), llama.cpp b13358, on a home server. Open weights; a derivative with refusals edited out, not the official release. |
-| **Harness** | 53ON 1.0.139 · Body 0.9.23 · Agents 1.2808 · Harness Cable 0.2.52 · MemoriaBios seeds 2.138. The start script refuses to run on any other Body or Agents. |
+| **Harness** | 53ON 1.0.139 · Body 0.9.23 · Agents 1.2808 (1.2826 after the first 117 tasks) · Harness Cable 0.2.52 · MemoriaBios seeds 2.138. The start script refuses to run on any other Body or Agents. |
 | **Agents** | Three agents on one task list, sharing one MemoriaBios memory. |
 | **Memory** | It starts from a new installation's memory plus the notes the agents saved themselves during the 28-task sample, which is not part of the 615. Nothing from the 615 is in it. Between tasks the chat is cleared and there is no sleep; the agent's MemoriaBios stays on, and it may save and recall during tasks. It never sees a verdict, a reference answer or the judge. Which agent ran each task, and when, is published. |
 | **Prompt** | The task text word for word, its start page, and the rules of our previous run plus one safety rule (never type payment, card or personal data; stop before any final book, pay or purchase button), word for word in [`prompt.txt`](prompt.txt). |
