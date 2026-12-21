@@ -1,5 +1,7 @@
 # 53ON Harness on WebVoyager with a small open model: conditions, fixed before the run
 
+**The run is finished: see [`RESULTS.md`](RESULTS.md).** 428 of 615 (69.6 %) in one attempt.
+
 Published in our repository before the first task of the run; nothing below changes after it, except what «Changes during the run» says.
 
 ## Tasks
@@ -25,6 +27,7 @@ d47f913b4784aa165ee0ca4e560c51221fc89daf42fa7ed0aca72475b28cb365  fechas_movidas
 
 ## Changes during the run
 - 18 December 2026, after 117 of the 615 tasks, with the run paused: the agent app went from Agents 1.2808 to 1.2826. It was updated for all our users that evening, not for this test; among other things it changes how the app keeps chats that are not on screen. The tasks, the prompt, the browser tools (Body 0.9.23), the model and the judge did not change. Results will be reported for the tasks before and after this point.
+- The agent app kept being updated for all our users during the run: Agents 1.2827 from task 129, 1.2831 from task 412 and 1.2838 from task 470. BodyTools 1.0205 (from task 470 at the latest) puts in English the tool messages that were still in Spanish.
 
 ## What runs
 | | |
