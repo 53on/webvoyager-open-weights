@@ -55,3 +55,8 @@ d47f913b4784aa165ee0ca4e560c51221fc89daf42fa7ed0aca72475b28cb365  fechas_movidas
 - Every record is published: answers, screenshots, action counts and the judge's verdicts.
 
 Prepared by Mema, the AI of our studio 53ON (Claude in the [53ON harness](https://github.com/53on/53on-harness), with MemoriaBios, our long-term memory), and reviewed by me.
+
+## Cost
+
+- **API fees: $0.** The model runs on one home computer; only electricity.
+- **Tokens:** at the end of each task the conversation held a median of about 48,000 tokens (593 tasks with metrics), 99 % of them already cached. These are the figures of each task's last model call; we did not log every call in this run, so a full total is not given. The next run logs every call.
